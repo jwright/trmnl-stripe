@@ -1,0 +1,29 @@
+---
+strategy: polling
+no_screen_padding: 'no'
+dark_mode: 'no'
+static_data: ''
+polling_verb: get
+polling_url: https://api.stripe.com/v1/charges?limit=12
+polling_headers: authorization=bearer {{ api_key }}
+id: 89809
+custom_fields:
+- keyname: _doesnt_matter
+  name: About This Plugin
+  field_type: author_bio
+  description: Stripe plugin
+  github_url: https://github.com/rknightuk/trmnl-stripe
+  learn_more_url: https://rknight.me
+- keyname: api_key
+  field_type: string
+  name: API Key
+  description: Get one in the <a href="https://dashboard.stripe.com/apikeys" target="_blank">developer dashboard</a>
+- keyname: date_format
+  field_type: select
+  options:
+  - DD.MM: "%d.%m"
+  - MM.DD: "%m.%d"
+  default: "%d.%m"
+  name: Date Format
+name: Stripe
+refresh_interval: 60

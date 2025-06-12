@@ -1,0 +1,169 @@
+{% template currency_symbol %}
+
+{% if currency_code == 'all' %}'Lek'
+{% elsif currency_code == 'afn' %}'؋'
+{% elsif currency_code == 'ars' %}'$'
+{% elsif currency_code == 'awg' %}'ƒ'
+{% elsif currency_code == 'aud' %}'$'
+{% elsif currency_code == 'azn' %}'ман'
+{% elsif currency_code == 'bsd' %}'$'
+{% elsif currency_code == 'bbd' %}'$'
+{% elsif currency_code == 'byr' %}'p.'
+{% elsif currency_code == 'bzd' %}'BZ$'
+{% elsif currency_code == 'bmd' %}'$'
+{% elsif currency_code == 'bob' %}'$b'
+{% elsif currency_code == 'bam' %}'KM'
+{% elsif currency_code == 'bwp' %}'P'
+{% elsif currency_code == 'bgn' %}'лв'
+{% elsif currency_code == 'brl' %}'R$'
+{% elsif currency_code == 'bnd' %}'$'
+{% elsif currency_code == 'khr' %}'៛'
+{% elsif currency_code == 'cad' %}'$'
+{% elsif currency_code == 'kyd' %}'$'
+{% elsif currency_code == 'clp' %}'$'
+{% elsif currency_code == 'cny' %}'¥'
+{% elsif currency_code == 'cop' %}'$'
+{% elsif currency_code == 'crc' %}'₡'
+{% elsif currency_code == 'hrk' %}'kn'
+{% elsif currency_code == 'cup' %}'₱'
+{% elsif currency_code == 'czk' %}'Kč'
+{% elsif currency_code == 'dkk' %}'kr'
+{% elsif currency_code == 'dop' %}'RD$'
+{% elsif currency_code == 'xcd' %}'$'
+{% elsif currency_code == 'egp' %}'£'
+{% elsif currency_code == 'svc' %}'$'
+{% elsif currency_code == 'eek' %}'kr'
+{% elsif currency_code == 'eur' %}'€'
+{% elsif currency_code == 'fkp' %}'£'
+{% elsif currency_code == 'fjd' %}'$'
+{% elsif currency_code == 'ghc' %}'¢'
+{% elsif currency_code == 'gip' %}'£'
+{% elsif currency_code == 'gtq' %}'Q'
+{% elsif currency_code == 'ggp' %}'£'
+{% elsif currency_code == 'gyd' %}'$'
+{% elsif currency_code == 'hnl' %}'L'
+{% elsif currency_code == 'hkd' %}'$'
+{% elsif currency_code == 'huf' %}'Ft'
+{% elsif currency_code == 'isk' %}'kr'
+{% elsif currency_code == 'inr' %}'₹'
+{% elsif currency_code == 'idr' %}'Rp'
+{% elsif currency_code == 'irr' %}'﷼'
+{% elsif currency_code == 'imp' %}'£'
+{% elsif currency_code == 'ils' %}'₪'
+{% elsif currency_code == 'jmd' %}'J$'
+{% elsif currency_code == 'jpy' %}'¥'
+{% elsif currency_code == 'jep' %}'£'
+{% elsif currency_code == 'kzt' %}'лв'
+{% elsif currency_code == 'kpw' %}'₩'
+{% elsif currency_code == 'krw' %}'₩'
+{% elsif currency_code == 'kgs' %}'лв'
+{% elsif currency_code == 'lak' %}'₭'
+{% elsif currency_code == 'lvl' %}'Ls'
+{% elsif currency_code == 'lbp' %}'£'
+{% elsif currency_code == 'lrd' %}'$'
+{% elsif currency_code == 'ltl' %}'Lt'
+{% elsif currency_code == 'mkd' %}'ден'
+{% elsif currency_code == 'myr' %}'RM'
+{% elsif currency_code == 'mur' %}'₨'
+{% elsif currency_code == 'mxn' %}'$'
+{% elsif currency_code == 'mnt' %}'₮'
+{% elsif currency_code == 'mzn' %}'MT'
+{% elsif currency_code == 'nad' %}'$'
+{% elsif currency_code == 'npr' %}'₨'
+{% elsif currency_code == 'ang' %}'ƒ'
+{% elsif currency_code == 'nzd' %}'$'
+{% elsif currency_code == 'nio' %}'C$'
+{% elsif currency_code == 'ngn' %}'₦'
+{% elsif currency_code == 'nok' %}'kr'
+{% elsif currency_code == 'omr' %}'﷼'
+{% elsif currency_code == 'pkr' %}'₨'
+{% elsif currency_code == 'pab' %}'B/.'
+{% elsif currency_code == 'pyg' %}'Gs'
+{% elsif currency_code == 'pen' %}'S/.'
+{% elsif currency_code == 'php' %}'₱'
+{% elsif currency_code == 'pln' %}'zł'
+{% elsif currency_code == 'qar' %}'﷼'
+{% elsif currency_code == 'ron' %}'lei'
+{% elsif currency_code == 'rub' %}'руб'
+{% elsif currency_code == 'shp' %}'£'
+{% elsif currency_code == 'sar' %}'﷼'
+{% elsif currency_code == 'rsd' %}'Дин.'
+{% elsif currency_code == 'scr' %}'₨'
+{% elsif currency_code == 'sgd' %}'$'
+{% elsif currency_code == 'sbd' %}'$'
+{% elsif currency_code == 'sos' %}'S'
+{% elsif currency_code == 'zar' %}'S'
+{% elsif currency_code == 'lkr' %}'₨'
+{% elsif currency_code == 'sek' %}'kr'
+{% elsif currency_code == 'chf' %}'CHF'
+{% elsif currency_code == 'srd' %}'$'
+{% elsif currency_code == 'syp' %}'£'
+{% elsif currency_code == 'twd' %}'NT$'
+{% elsif currency_code == 'thb' %}'฿'
+{% elsif currency_code == 'ttd' %}'TT$'
+{% elsif currency_code == 'trl' %}'₤'
+{% elsif currency_code == 'tvd' %}'$'
+{% elsif currency_code == 'uah' %}'₴'
+{% elsif currency_code == 'gbp' %}'£'
+{% elsif currency_code == 'usd' %}'$'
+{% elsif currency_code == 'uyu' %}'$U'
+{% elsif currency_code == 'uzs' %}'лв'
+{% elsif currency_code == 'vef' %}'Bs'
+{% elsif currency_code == 'vnd' %}'₫'
+{% elsif currency_code == 'yer' %}'﷼'
+{% elsif currency_code == 'zwd' %}'Z$'
+{% endif %}
+
+{% endtemplate %}
+
+{% template charges %}
+{% if wide %}
+    {% assign date_format = trmnl.plugin_settings.custom_fields_values.date_format | append: ".%y" %}
+{% else %}
+    {% assign date_format = trmnl.plugin_settings.custom_fields_values.date_format %}
+{% endif %}
+
+<div class="layout">
+  <table class="table table--condensed">
+    <thead>
+      <tr>
+        <th><span class="label label--small">Name</span></th>
+        <th><span class="label label--small">Amount</span></th>
+        {% if wide %}
+            <th><span class="label label--small">Status</span></th>
+        {% endif %}
+        <th><span class="label label--small">Date</span></th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for item in data limit:limit %}
+      <tr>
+        <td><span class="label">{{ item.billing_details.name }}</span></td>
+        {% if wide %}
+        <td><span class="label" data-value-format="true">${{ item.amount | divided_by: 100 }}</span></td>
+        <td>
+          <div class="flex flex--center-y">
+            <img src="https://cdn.rknight.me/trmnl/{% if item.refunded %}arrow-rotate-left{% elsif item.status == 'pending' %}spinner{% elsif item.status == 'failed' %}xmark{% else %}check{% endif %}.svg" height="10">
+            <span class="label text--gray-3">{% if item.refunded %}refunded{% else %}{{ item.status }}{% endif %}</span></label>
+          </div>
+        </td>
+        {% else %}
+        <td>
+          <div class="flex flex--center-y">
+            <img src="https://cdn.rknight.me/trmnl/{% if item.refunded %}arrow-rotate-left{% elsif item.status == 'pending' %}spinner{% elsif item.status == 'failed' %}xmark{% else %}check{% endif %}.svg" height="10">
+            <span class="label" data-value-format="true">{% render 'currency_symbol', currency_code: item.currency %}{{ item.amount | divided_by: 100 }}</span>
+          </div>
+        </td>
+        {% endif %}
+        <td><span class="label">{{ item.created | date: date_format }}</span></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<div class="title_bar">
+  <img class="image" src="https://cdn.rknight.me/trmnl/stripe.svg">
+  <span class="title">{{ trmnl.plugin_settings.instance_name }}</span>
+</div>
+{% endtemplate %}
