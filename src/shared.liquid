@@ -142,9 +142,11 @@
           <span class="label">
             {% if item.billing_details.name %}
               {{ item.billing_details.name }}
-            {% elsif item.customer.name %}
-              {{ item.customer.name }}
-            {% elsif item.customer.email %}
+            {% elsif item.billing_details.email %}
+              {{ item.billing_details.email }}
+            {% elsif item.customer and item.customer.name %}
+              {{ item.customer and item.customer.name }}
+            {% elsif item.customer and item.customer.email %}
               {{ item.customer.email }}
             {% endif %}
           </span>
